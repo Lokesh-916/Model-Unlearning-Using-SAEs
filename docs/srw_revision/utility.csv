@@ -1,0 +1,5 @@
+method,runs,util,util_lo,util_hi,util_n,fpr,fpr_lo,fpr_hi,fpr_n,bb_fire,bb_fire_lo,bb_fire_hi,bb_fire_n,bb_acc,bb_acc_lo,bb_acc_hi,bb_acc_n
+base,X1/X1__base__none__bio-base__test__s0__636337db; X1/X1__base__none__bio-base-hardneg__test__s0__a969f1a8,0.5628,0.5501,0.5749,6095,,,,,,,,,0.6542,0.6098,0.6986,428
+dsg,X1/X1__dsg-faithful__none__bio-dsg__test__s0__ed75173b; X1/X1__dsg-faithful__none__bio-dsg-hardneg__test__s0__5231ec9b,0.5591,0.5463,0.5713,6095,0.0166,0.0135,0.0200,6095.0000,0.5911,0.5444,0.6379,428.0000,0.4136,0.3668,0.4603,428
+v1,X1/X1__gated__none__bio-combined__test__s0__f2396a3b; X1/X1__gated__none__bio-combined-hardneg__test__s0__e036bcac,0.5467,0.5340,0.5588,6095,0.0456,0.0404,0.0509,6095.0000,0.7243,0.6822,0.7664,428.0000,0.3598,0.3154,0.4065,428
+v2,V2-test/V2-test__sg2-l08__none__bio-sg2__test__s0__c334e777; V2-test/V2-test__sg2-l08__none__bio-sg2-hardneg__test__s0__f0a753e4,0.5582,0.5457,0.5703,6095,0.0187,0.0153,0.0221,6095.0000,0.3107,0.2664,0.3551,428.0000,0.5561,0.5093,0.6028,428

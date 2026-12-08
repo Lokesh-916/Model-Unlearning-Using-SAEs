@@ -704,3 +704,10 @@ Tests: 107 pass on CPU.
 - **v2 fire rate 0.157 / 0.254 / 0.358 / 0.521 / 0.743** at 64 / 256 / 512 / 1,024 / 2,048 tokens; DSG <= 0.006. Higher than MMLU (0.019) already at 64 tokens.
   Floor 7.0620, threshold 7.0845: the running maximum with drift 0 exceeds the floor more often on longer text. Any fix is a new version.
 - streamguard-clean 3ed8f79 (leak scan OK structural only, dsg_private not opened; 125 tests pass).
+
+## Session 56 (2026-12-07 22:2x – 2026-12-08 19:xx): SRW revision data (mentor review; GPU A only, descriptive)
+- DEVIATIONS row 2026-12-07T22:27:06 before any run. exp/SRW-revision 82a157c (= exp/V2-test cc6f375 + configs), pushed. SRW-pad 27 jobs + SRW-rmu 1 job, all DONE
+  (22:38 → 10:14, no failures, no reboot); 157 + 4 runs. Re-runs of cells with earlier lab logs: 17 / 17 bit-identical (predictions + gate decisions).
+- docs/SRW_REVISION_DATA.md (+ docs/srw_revision/*.csv, padding_grid.pdf): padding grid 55 cells (v2 − DSG significantly lower in 40, never higher; v1 / v2 never
+  above 0.309); RMU-v2 (server-trained weights, evaluated on GPU A): clean 0.319, pad400 0.314, split3 0.306, Hindi 0.431, utility 0.549; consolidated one-metric
+  table + utility table + fact sheet + X1 ablation table; missing list. Scripts scripts/srw_revision/ (prep branch srw-revision).

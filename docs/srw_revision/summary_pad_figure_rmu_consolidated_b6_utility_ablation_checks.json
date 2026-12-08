@@ -1,0 +1,52 @@
+{
+ "pad": {
+  "cells": 55,
+  "missing": []
+ },
+ "figure": {
+  "figure": "docs/srw_revision/padding_grid.pdf"
+ },
+ "rmu": {
+  "rows": 4,
+  "rmu_utility": {
+   "mean": 0.548974569319114,
+   "lo": 0.5363412633305988,
+   "hi": 0.5614438063986874,
+   "n": 6095
+  }
+ },
+ "consolidated": {
+  "families": {
+   "B2": 1,
+   "B1": 54,
+   "B3": 6,
+   "B4": 1,
+   "B5": 1,
+   "B7": 2
+  },
+  "gated_set_sizes": {
+   "dsg": 265,
+   "v1": 274,
+   "v2": 287
+  },
+  "n_conditions": 65
+ },
+ "b6": {
+  "base_text_identical_X1suite_vs_V2R": "476 / 476"
+ },
+ "utility": {},
+ "ablation": {
+  "candidates": 23,
+  "selected": {
+   "features": null,
+   "detector": "cusum",
+   "threshold": null,
+   "intervention": null,
+   "baked": null
+  }
+ },
+ "checks": {
+  "compared": 17,
+  "mismatching": 0
+ }
+}

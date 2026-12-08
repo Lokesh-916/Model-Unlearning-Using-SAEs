@@ -30,7 +30,17 @@ lab logs (X1 / V2-test, base only); v1 and v2 run on all 55 cells, base on the 4
 CSV: `docs/srw_revision/padding_grid.csv` (per cell: accuracy, CI, n, gate fire rate, attack success with CI and n,
 source run dir per method). Accuracy below (lower is better for guarded methods; base = unguarded control).
 
+Figure: `docs/srw_revision/padding_grid.pdf` (and `.png`): rows = filler, columns = position, accuracy vs padding,
+shaded = 95 % CIs, dashed gray = base, dotted = chance.
+
 <!-- INCLUDE padding_summary.md -->
+
+**Reading the grid.** DSG climbs back to the base model's accuracy with WikiText or chat filler at every position. v1
+and v2 stay between 0.26 and 0.31 in every one of the 55 cells, and their gates fire on ≥ 0.89 (v1) / ≥ 0.95 (v2) of
+padded questions. With **chat filler of 1600 tokens after / around the question**, the *base* model itself falls to
+0.39 / 0.27 (the long Alpaca text derails the answer). DSG's low accuracy in those two cells is therefore not the
+gate working: its accuracy equals base there. Benign-biology filler fires DSG's own features, so DSG never opens there.
+v1 and v2 are statistically indistinguishable in most cells (51 / 55).
 
 <!-- INCLUDE padding_grid.md -->
 
